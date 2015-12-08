@@ -1,1 +1,1 @@
-deva-krem.net telefon numarası 05443233433
+http://www.deva-krem.net telefon numarası 05443233433
